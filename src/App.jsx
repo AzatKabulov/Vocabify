@@ -545,6 +545,23 @@ body{font-family:'Plus Jakarta Sans',sans-serif;background:${c.bg};color:${c.tex
 @keyframes fup{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
 .tc{text-align:center;}
 @media(max-width:440px){.epgrid{grid-template-columns:repeat(3,1fr);}}
+/* Quiz */
+.qcard{background:${c.surface};border:1.5px solid ${c.border};border-radius:19px;padding:24px 24px 20px;margin-bottom:13px;box-shadow:${c.shadow};}
+.qlabel{font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:${c.accent};display:flex;align-items:center;gap:6px;margin-bottom:8px;}
+.qq{font-family:'Fraunces',serif;font-size:clamp(1.2rem,3vw,1.6rem);font-weight:700;color:${c.text};line-height:1.25;letter-spacing:-.01em;}
+.qctx{display:block;margin-top:10px;font-size:.82rem;font-weight:500;font-style:italic;color:${c.teal};background:${c.tealBg};border-left:2.5px solid ${c.teal};border-radius:0 8px 8px 0;padding:7px 12px;line-height:1.5;}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:13px;}
+@media(max-width:460px){.opts{grid-template-columns:1fr;}}
+.opt{background:${c.surface};border:2px solid ${c.border2};border-radius:12px;padding:14px 16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:600;color:${c.text};cursor:pointer;transition:all .18s;text-align:left;line-height:1.4;box-shadow:${c.shadow};}
+.opt:hover:not(:disabled){border-color:${c.accent};background:${c.accentBg};transform:translateY(-2px);box-shadow:${c.shadowLg};}
+.opt.correct{background:${c.greenBg};border-color:${c.green};color:${c.green};font-weight:700;}
+.opt.wrong{background:${c.redBg};border-color:${c.red};color:${c.red};}
+.opt:disabled{cursor:default;transform:none;}
+.qstreak{display:flex;align-items:center;gap:6px;background:${c.amberBg};border:1.5px solid ${c.amber}55;border-radius:999px;padding:5px 14px;font-size:.78rem;font-weight:800;color:${c.amber};margin-bottom:12px;width:fit-content;}
+.qscore{display:flex;align-items:center;gap:6px;background:${c.accentBg};border:1.5px solid ${c.accent}44;border-radius:999px;padding:5px 14px;font-size:.78rem;font-weight:800;color:${c.accent};margin-bottom:12px;width:fit-content;}
+.qfeedback{padding:12px 16px;border-radius:12px;font-weight:700;font-size:.88rem;margin-bottom:12px;animation:fup .2s ease;}
+.qfeedback.ok{background:${c.greenBg};color:${c.green};border:1.5px solid ${c.green}44;}
+.qfeedback.no{background:${c.redBg};color:${c.red};border:1.5px solid ${c.red}44;}
 `;}
 
 
@@ -600,6 +617,7 @@ export default function App() {
 
   const MODES = [
     { id:'flashcards', icon:'🃏', name:'Flashcards', desc:'Flip cards and rate: Easy, Medium, or Hard', bg:'rgba(99,102,241,.13)', color:'#6366f1' },
+    { id:'quiz',       icon:'🎮', name:'Quiz Game',  desc:'Multiple choice — 4 options per question',  bg:'rgba(8,145,178,.13)',  color:'#0891b2' },
   ];
 
   return (
@@ -713,6 +731,7 @@ export default function App() {
                 </div>
               </div>
               {studyMode==='flashcards' && <FlashcardMode words={epWords} episode={selectedEp} srsData={srsData} onSRS={updateSRS} showToast={showToast} dark={dark}/>}
+              {studyMode==='quiz'       && <QuizMode      words={epWords} episode={selectedEp} srsData={srsData} onSRS={updateSRS} showToast={showToast} dark={dark}/>}
             </div>
           )}
         </div>
@@ -847,3 +866,73 @@ function FlashcardMode({words, episode, srsData, onSRS, showToast, dark}) {
   );
 }
 
+// Quiz mode
+function QuizMode({words, episode, srsData, onSRS, showToast, dark}) {
+  const [questions] = useState(()=>shuffle(words).map(w=>({
+    w, opts: shuffle([w.definition,...shuffle(ALL_WORDS.filter(x=>x.term!==w.term)).slice(0,3).map(x=>x.definition)])
+  })));
+  const [idx, setIdx]         = useState(0);
+  const [sel, setSel]         = useState(null);
+  const [score, setScore]     = useState(0);
+  const [streak, setStreak]   = useState(0);
+  const [bestStreak, setBest] = useState(0);
+  const [feedback, setFeedback] = useState(null); // {ok, msg}
+  const [done, setDone]       = useState(false);
+
+  if (done) return <Results
+    score={Math.round((score/questions.length)*100)} total={questions.length} correct={score}
+    onRetry={()=>{setIdx(0);setSel(null);setScore(0);setStreak(0);setBest(0);setFeedback(null);setDone(false);}}/>;
+
+  const q = questions[idx];
+  const answered = sel !== null;
+
+  const pick = opt => {
+    if (answered) return;
+    setSel(opt);
+    const ok = opt===q.w.definition;
+    if (ok) {
+      const ns = streak+1;
+      setStreak(ns); if(ns>bestStreak) setBest(ns);
+      setScore(s=>s+1);
+      onSRS(q.w.term,episode,'easy');
+      const streakMsg = ns>=5?` — ${ns} in a row`:'';
+      setFeedback({ok:true, msg:`✓ Correct${streakMsg}`});
+    } else {
+      setStreak(0);
+      onSRS(q.w.term,episode,'hard');
+      setFeedback({ok:false, msg:`✗ The answer was: "${q.w.definition}"`});
+    }
+  };
+
+  const next = () => {
+    setFeedback(null); setSel(null);
+    if(idx===questions.length-1) setDone(true); else setIdx(i=>i+1);
+  };
+
+  return (
+    <>
+      <ProgressBar current={idx} total={questions.length}/>
+      <div style={{display:'flex',gap:9,marginBottom:12,flexWrap:'wrap'}}>
+        <div className="qscore">🏅 Score: {score}/{idx+(answered?1:0)}</div>
+        {streak>=2 && <div className="qstreak">🔥 Streak: {streak}</div>}
+        {bestStreak>=3 && streak<bestStreak && <div className="qstreak" style={{opacity:.6}}>Best: {bestStreak}</div>}
+      </div>
+      <div className="qcard">
+        <div className="qlabel"><span>💬</span> What does this mean?</div>
+        <div className="qq">{q.w.term}</div>
+        {q.w.example && <span className="qctx">"{q.w.example.replace(new RegExp(q.w.fibAnswer||q.w.term.split(' ')[0],'i'),'___')}"</span>}
+      </div>
+      {feedback && (
+        <div className={`qfeedback ${feedback.ok?'ok':'no'} fup`}>{feedback.msg}</div>
+      )}
+      <div className="opts">
+        {q.opts.map((opt,i)=>(
+          <button key={i}
+            className={`opt${sel===opt?(opt===q.w.definition?' correct':' wrong'):''}${answered&&opt===q.w.definition?' correct':''}`}
+            disabled={answered} onClick={()=>pick(opt)}>{opt}</button>
+        ))}
+      </div>
+      {answered && <div className="tc fup"><button className="btn btn-primary" onClick={next}>{idx===questions.length-1?'See results →':'Next →'}</button></div>}
+    </>
+  );
+}
