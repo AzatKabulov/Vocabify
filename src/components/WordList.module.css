@@ -1,0 +1,52 @@
+.list {
+  border-top: 1px solid var(--line);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 15rem 1fr 9rem;
+  gap: 0.25rem 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.term {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.term button {
+  margin-top: -0.4rem;
+}
+
+.example {
+  margin-top: 0.15rem;
+  color: var(--ink-soft);
+}
+
+.example mark {
+  color: var(--ink);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 48rem) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+  }
+}

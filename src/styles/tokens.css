@@ -1,0 +1,67 @@
+/* Colours come from Monica's apartment: the purple door, the yellow frame around the peephole,
+   the teal kitchen. */
+:root {
+  --door: #5b4694;
+  --door-shade: #46357a;
+  --door-light: #7058ad;
+  --frame: #f2c230;
+  --frame-shade: #c9971a;
+
+  --bg: #f3f1f8;
+  --surface: #ffffff;
+  --ink: #231a3d;
+  --ink-soft: #5d5475;
+  --line: #ddd7ea;
+  --control: #8d83a6;
+  --link: #5b4694;
+  --mark: #fbe7a6;
+
+  --button: #5b4694;
+  --button-hover: #46357a;
+
+  --right: #0f6b62;
+  --right-tint: #e2f3f0;
+  --wrong: #a8391a;
+  --wrong-tint: #fbe9e2;
+
+  /* One hue, darker as a word gets better known. */
+  --status-new: #ddd7ea;
+  --status-learning: #a893dd;
+  --status-reviewing: #7a5fc0;
+  --status-mastered: #46307f;
+
+  --font-display: 'Caprasimo', 'Cooper Black', Georgia, serif;
+  --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --door: #5b4694;
+  --door-shade: #44346f;
+  --door-light: #7a63b8;
+
+  --bg: #1a1429;
+  --surface: #261e3b;
+  --ink: #f0ecf9;
+  --ink-soft: #b3a8cd;
+  --line: #3d3356;
+  --control: #7d7199;
+  --link: #c0aef5;
+  --mark: #5c4a14;
+
+  --button: #6b54a8;
+  --button-hover: #7a63b8;
+
+  --right: #6fd3c4;
+  --right-tint: #173a3a;
+  --wrong: #ffa184;
+  --wrong-tint: #4a2419;
+
+  --status-new: #3d3356;
+  --status-learning: #6a55a3;
+  --status-reviewing: #9a85d6;
+  --status-mastered: #d3c6f7;
+
+  color-scheme: dark;
+}

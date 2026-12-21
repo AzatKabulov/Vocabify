@@ -1,0 +1,15 @@
+.button {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--link);
+}
+
+.button:hover {
+  background: color-mix(in srgb, var(--link) 14%, transparent);
+}

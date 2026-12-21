@@ -1,0 +1,55 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+
+.swatch {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+}
+
+.thin,
+.tall {
+  display: flex;
+  gap: 2px;
+}
+
+.thin {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.tall {
+  height: 28px;
+}
+
+.thin > span,
+.tall > span {
+  flex-basis: 0;
+}
+
+.tall > span {
+  border-radius: 4px;
+}
+
+[data-status='new'] {
+  background: var(--status-new);
+}
+
+[data-status='learning'] {
+  background: var(--status-learning);
+}
+
+[data-status='reviewing'] {
+  background: var(--status-reviewing);
+}
+
+[data-status='mastered'] {
+  background: var(--status-mastered);
+}
