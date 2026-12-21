@@ -1,0 +1,285 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.bar progress {
+  flex: 1;
+  height: 8px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--line);
+  overflow: hidden;
+  appearance: none;
+}
+
+.bar progress::-webkit-progress-bar {
+  background: var(--line);
+}
+
+.bar progress::-webkit-progress-value {
+  background: var(--status-reviewing);
+  transition: width 0.3s;
+}
+
+.bar progress::-moz-progress-bar {
+  background: var(--status-reviewing);
+}
+
+.flashcard {
+  display: grid;
+  grid-template-columns: 21rem 1fr;
+  gap: 3rem;
+  align-items: center;
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+.ratings {
+  display: grid;
+  gap: 1rem;
+  font-size: 1.125rem;
+}
+
+.ratingButtons {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.rating {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.rating span {
+  color: var(--ink-soft);
+  font-size: 1rem;
+}
+
+.rating:hover {
+  border-color: var(--link);
+}
+
+.note,
+.keys {
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+.keys kbd,
+.option kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 0.35em;
+  border: 1px solid var(--control);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (hover: none) {
+  .keys,
+  .option kbd {
+    display: none;
+  }
+}
+
+.question {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+.termRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sentence {
+  margin-top: 0.5rem;
+  font-size: 1.1875rem;
+}
+
+.options {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.option {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  text-align: left;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--link);
+}
+
+.option[aria-pressed='true'] {
+  border-color: var(--link);
+  box-shadow: inset 0 0 0 2px var(--link);
+}
+
+.option:disabled {
+  color: var(--ink-soft);
+}
+
+.option[data-result='right'] {
+  border-color: var(--right);
+  background: var(--right-tint);
+  color: var(--right);
+}
+
+.option[data-result='wrong'] {
+  border-color: var(--wrong);
+  background: var(--wrong-tint);
+  color: var(--wrong);
+}
+
+.feedback {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+}
+
+.feedback[data-result='right'] {
+  background: var(--right-tint);
+  color: var(--right);
+}
+
+.feedback[data-result='wrong'] {
+  background: var(--wrong-tint);
+  color: var(--wrong);
+}
+
+.prompt {
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2rem);
+}
+
+.blankSentence {
+  font-size: 1.25rem;
+  line-height: 2.4;
+}
+
+.blank {
+  max-width: 100%;
+  margin-inline: 0.2em;
+  padding: 0.15rem 0.5rem;
+  border: 0;
+  border-bottom: 3px solid var(--link);
+  border-radius: 4px 4px 0 0;
+  background: var(--surface);
+  text-align: center;
+}
+
+.blank:focus-visible {
+  outline-width: 2px;
+  outline-offset: 0;
+}
+
+.blank[data-result='right'] {
+  border-color: var(--right);
+  color: var(--right);
+}
+
+.blank[data-result='wrong'] {
+  border-color: var(--wrong);
+  color: var(--wrong);
+}
+
+.nudge:empty {
+  display: none;
+}
+
+.matchGrid {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 1rem;
+}
+
+.matchGrid ul {
+  display: grid;
+  gap: 0.6rem;
+  align-content: start;
+}
+
+.results {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.results h1:focus {
+  outline: none;
+}
+
+.results section {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 48rem) {
+  .bar {
+    margin-bottom: 1.25rem;
+  }
+
+  .flashcard {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    justify-items: center;
+  }
+
+  .ratings {
+    width: min(100%, 21rem);
+    gap: 0.6rem;
+  }
+
+  .ratingButtons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .rating {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 0.6rem 0.25rem;
+  }
+
+  .rating span {
+    font-size: 0.875rem;
+  }
+
+  .matchGrid {
+    gap: 0.6rem;
+  }
+
+  .matchGrid .option {
+    padding: 0.6rem 0.7rem;
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+
+  .feedback {
+    flex-direction: column;
+    align-items: start;
+  }
+}

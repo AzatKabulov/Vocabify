@@ -1,0 +1,174 @@
+.doorway {
+  position: relative;
+  width: min(100%, 21rem);
+  height: 27rem;
+  border: 10px solid var(--line);
+  border-bottom-width: 4px;
+  background: var(--surface);
+  perspective: 1400px;
+}
+
+.room {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.75rem;
+  overflow-y: auto;
+}
+
+.room:focus {
+  outline: none;
+}
+
+.termRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.term {
+  color: var(--link);
+  font-weight: 700;
+}
+
+.definition {
+  font-size: 1.375rem;
+  line-height: 1.35;
+}
+
+.example {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.example mark {
+  color: var(--ink);
+}
+
+.door {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  padding: 0 2.25rem;
+  border: 0;
+  background: linear-gradient(100deg, var(--door-shade), var(--door) 22%);
+  color: #fff;
+  transform-origin: left;
+  backface-visibility: hidden;
+  transition: transform 0.6s cubic-bezier(0.5, 0, 0.3, 1);
+}
+
+/* The two recessed panels every apartment door has. */
+.door::before,
+.door::after {
+  content: '';
+  position: absolute;
+  inset-inline: 1.5rem;
+  border: 2px solid var(--door-shade);
+  border-right-color: var(--door-light);
+  border-bottom-color: var(--door-light);
+}
+
+.door::before {
+  top: 1.5rem;
+  height: 3.75rem;
+}
+
+.door::after {
+  bottom: 1.5rem;
+  height: 3.75rem;
+}
+
+.doorway[data-open='true'] .door {
+  transform: rotateY(-105deg);
+}
+
+@media (hover: hover) {
+  .doorway[data-open='false'] .door:hover {
+    transform: rotateY(-6deg);
+  }
+}
+
+.door:focus-visible {
+  outline-color: var(--frame);
+  outline-offset: -8px;
+}
+
+/* A rectangle with a round boss on each corner, like the frame around the peephole. */
+.frame {
+  --boss: 1.2rem;
+  --inset: 0.45rem;
+  display: block;
+  width: 100%;
+  padding: 1.35rem;
+  background:
+    radial-gradient(closest-side, var(--frame) 96%, transparent) 0 0,
+    radial-gradient(closest-side, var(--frame) 96%, transparent) 100% 0,
+    radial-gradient(closest-side, var(--frame) 96%, transparent) 0 100%,
+    radial-gradient(closest-side, var(--frame) 96%, transparent) 100% 100%,
+    linear-gradient(var(--frame), var(--frame)) center;
+  background-size:
+    calc(var(--boss) * 2) calc(var(--boss) * 2),
+    calc(var(--boss) * 2) calc(var(--boss) * 2),
+    calc(var(--boss) * 2) calc(var(--boss) * 2),
+    calc(var(--boss) * 2) calc(var(--boss) * 2),
+    calc(100% - var(--inset) * 2) calc(100% - var(--inset) * 2);
+  background-repeat: no-repeat;
+}
+
+.peephole {
+  display: grid;
+  place-items: center;
+  min-height: 9rem;
+  padding: 0.75rem 0.5rem;
+  border-radius: 4px;
+  background: var(--door);
+  box-shadow:
+    0 0 0 3px var(--frame-shade),
+    inset 0 3px 0 var(--door-shade);
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  line-height: 1.2;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.knob {
+  position: absolute;
+  right: 0.7rem;
+  top: 50%;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 5.5rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff3c4, var(--frame) 45%, var(--frame-shade));
+}
+
+/* Leaves room for the rating buttons without scrolling. */
+@media (max-width: 48rem) {
+  .doorway {
+    height: clamp(20rem, 52svh, 27rem);
+  }
+
+  .door::before,
+  .door::after {
+    height: 2.5rem;
+  }
+
+  .knob {
+    margin-top: 4.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doorway[data-open='false'] .door:hover {
+    transform: none;
+  }
+}

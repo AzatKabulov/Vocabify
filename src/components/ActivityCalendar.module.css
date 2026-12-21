@@ -1,0 +1,68 @@
+.calendar {
+  width: 100%;
+  max-width: 26rem;
+  border-spacing: 3px;
+  table-layout: fixed;
+}
+
+.calendar th {
+  width: 2.5rem;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+}
+
+.calendar td {
+  position: relative;
+  height: 1.35rem;
+  padding: 0;
+  border-radius: 3px;
+}
+
+.calendar td[data-label]:hover::after {
+  content: attr(data-label);
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 6px);
+  z-index: 1;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.875rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+[data-level='0'] {
+  background: var(--status-new);
+}
+
+[data-level='1'] {
+  background: var(--status-learning);
+}
+
+[data-level='2'] {
+  background: var(--status-reviewing);
+}
+
+[data-level='3'] {
+  background: var(--status-mastered);
+}
+
+.key {
+  margin-top: 0.5rem;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.key i {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-left: 0.4rem;
+  border-radius: 3px;
+  vertical-align: -0.05rem;
+}
