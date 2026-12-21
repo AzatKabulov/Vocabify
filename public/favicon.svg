@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#5b4694" />
+  <path
+    fill="#f2c230"
+    fill-rule="evenodd"
+    d="M20 8h24a8 8 0 0 1 8 8 6 6 0 0 1 2 6v20a6 6 0 0 1-2 6 8 8 0 0 1-8 8H20a8 8 0 0 1-8-8 6 6 0 0 1-2-6V22a6 6 0 0 1 2-6 8 8 0 0 1 8-8Zm1 11v26h22V19Z"
+  />
+</svg>

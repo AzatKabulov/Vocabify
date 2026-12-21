@@ -11,7 +11,7 @@ Open a terminal / command prompt and run:
 ```
 node --version
 ```
-You should see something like `v18.x.x` or higher.
+You should see something like `v22.12.0` or higher.
 If not, download Node.js from: https://nodejs.org
 
 ---
@@ -27,19 +27,18 @@ This will take 1–2 minutes the first time. It downloads React and everything n
 
 ### Step 3 — Start the app
 ```
-npm start
+npm run dev
 ```
-Your browser will automatically open at **http://localhost:3000** 🎉
+Then open **http://localhost:5173** in your browser 🎉
 
 ---
 
 ## 📁 Project structure
 ```
 Vocabify/
-  public/
-    index.html        ← the HTML shell
+  index.html          ← the HTML shell
   src/
-    index.js          ← entry point
+    main.tsx          ← entry point
     App.jsx           ← the entire app (edit this to customize)
   package.json        ← project config
   README.md           ← this file
@@ -48,6 +47,6 @@ Vocabify/
 ---
 
 ## 💡 Tips
-- Every time you want to use the app, just open a terminal in this folder and run `npm start`
+- Every time you want to use the app, just open a terminal in this folder and run `npm run dev`
 - Press `Ctrl+C` in the terminal to stop the app
 - Your streak and mastered words are saved in your browser's localStorage
