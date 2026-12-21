@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "S1E1",
+    "title": "The One Where Monica Gets a Roommate",
+    "words": [
+      {
+        "term": "(One) had better",
+        "definition": "Used to express that something would be a good idea",
+        "example": "You had better bring a jacket, it's cold outside",
+        "cloze": "had better"
+      },
+      {
+        "term": "Buzzer",
+        "definition": "The button that opens the door to an apartment building",
+        "example": "Could you press the buzzer and let him in?",
+        "cloze": "buzzer"
+      },
+      {
+        "term": "Catch on",
+        "definition": "To become aware of something",
+        "example": "I should have caught on that he was drunk because he could barely walk",
+        "cloze": "caught on"
+      },
+      {
+        "term": "Crash on (sb's) couch",
+        "definition": "To sleep at someone's house on their couch",
+        "example": "Max is crashing on our couch until he can find a new apartment",
+        "cloze": "crashing"
+      },
+      {
+        "term": "Drift apart",
+        "definition": "To become more distant in a relationship",
+        "example": "They got a divorce after drifting apart during their five years of marriage",
+        "cloze": "drifting apart"
+      },
+      {
+        "term": "Get screwed",
+        "definition": "To get tricked; to get a bad deal",
+        "example": "He got screwed on the price of his new car",
+        "cloze": "screwed"
+      },
+      {
+        "term": "Honeymoon",
+        "definition": "The trip you take after getting married",
+        "example": "They spent their honeymoon in Aruba",
+        "cloze": "honeymoon"
+      },
+      {
+        "term": "Mess",
+        "definition": "An extremely unorganized state",
+        "example": "The kitchen is a mess, clean it up",
+        "cloze": "mess"
+      },
+      {
+        "term": "Over and over",
+        "definition": "Repeatedly",
+        "example": "He kept playing the song over and over",
+        "cloze": "over and over"
+      },
+      {
+        "term": "Split (sth)",
+        "definition": "To share something",
+        "example": "Want to split the last cookie?",
+        "cloze": "split"
+      },
+      {
+        "term": "Walk out on (sb)",
+        "definition": "To abandon someone",
+        "example": "He walked out on his wife two months ago",
+        "cloze": "walked out on"
+      },
+      {
+        "term": "Geek",
+        "definition": "Someone with very specific, sometimes nerdy interests",
+        "example": "Many geeks are obsessed with Star Trek",
+        "cloze": "geeks"
+      },
+      {
+        "term": "All of a sudden",
+        "definition": "Used when something unexpected happens",
+        "example": "All of a sudden it started raining",
+        "cloze": "all of a sudden"
+      },
+      {
+        "term": "Hit on (sb)",
+        "definition": "To openly express romantic interest in someone",
+        "example": "Please don't hit on my sister",
+        "cloze": "hit on"
+      },
+      {
+        "term": "Are you kidding",
+        "definition": "An expression of disbelief",
+        "example": "Messi is injured, are you kidding?",
+        "cloze": "are you kidding"
+      },
+      {
+        "term": "Come on!",
+        "definition": "Expression of disbelief or used to convince someone",
+        "example": "Come on! You're going out with the guy, there must be something wrong with him",
+        "cloze": "come on"
+      },
+      {
+        "term": "Have a crush on (sb)",
+        "definition": "To have romantic feelings towards someone",
+        "example": "I had a crush on you in High School",
+        "cloze": "crush"
+      },
+      {
+        "term": "Ask (sb) out",
+        "definition": "To ask someone to go on a date with you",
+        "example": "If you like her, you should ask her out",
+        "cloze": "ask her out"
+      },
+      {
+        "term": "Turn out",
+        "definition": "To result in a certain way",
+        "example": "It turns out she's not pregnant",
+        "cloze": "turns out"
+      },
+      {
+        "term": "Freak out",
+        "definition": "To panic or be overcome with anxiety",
+        "example": "She freaks out every time she sees a spider",
+        "cloze": "freaks out"
+      },
+      {
+        "term": "Hang out",
+        "definition": "To spend time with someone or in a place",
+        "example": "Want to go hang out at the mall?",
+        "cloze": "hang out"
+      }
+    ]
+  },
+  {
+    "id": "S1E2",
+    "title": "The One with the Sonogram at the End",
+    "words": [
+      {
+        "term": "After all",
+        "definition": "Despite expectations",
+        "example": "I guess I didn't need my umbrella, after all.",
+        "cloze": "after all"
+      },
+      {
+        "term": "Be a thing",
+        "definition": "To be a romantic couple",
+        "example": "Did you know they are a thing?",
+        "cloze": "a thing"
+      },
+      {
+        "term": "Bring (sth) up",
+        "definition": "To mention something in conversation",
+        "example": "Were you planning on bringing up the big news?",
+        "cloze": "bringing up"
+      },
+      {
+        "term": "Chances are",
+        "definition": "Likely",
+        "example": "Chances are it will rain all weekend",
+        "cloze": "chances are"
+      },
+      {
+        "term": "Dread (sth)",
+        "definition": "To anticipate something with fear or anxiety",
+        "example": "I'm dreading my English exam; I haven't studied anything",
+        "cloze": "dreading"
+      },
+      {
+        "term": "Driven",
+        "definition": "Strongly motivated to succeed",
+        "example": "We hired him because he's extremely driven",
+        "cloze": "driven"
+      },
+      {
+        "term": "Have a thing for (sb)",
+        "definition": "To be attracted to someone",
+        "example": "I had a thing for her until I found out she was mean",
+        "cloze": "a thing for"
+      },
+      {
+        "term": "Roll with the Punches",
+        "definition": "To adapt to a difficult situation, go with the flow",
+        "example": "She got fired but decided to roll with the punches",
+        "cloze": "roll with the punches"
+      },
+      {
+        "term": "Shoot for the stars",
+        "definition": "To aim for big goals in life",
+        "example": "Believe in yourself and you can shoot for the stars",
+        "cloze": "shoot for the stars"
+      },
+      {
+        "term": "Wind up",
+        "definition": "To end up, to result in a certain way",
+        "example": "The game was cancelled so we wound up watching a movie instead",
+        "cloze": "wound up"
+      },
+      {
+        "term": "Dump",
+        "definition": "To break up with someone",
+        "example": "He dumped her after six months of dating",
+        "cloze": "dumped"
+      }
+    ]
+  },
+  {
+    "id": "S1E3",
+    "title": "The One with the Thumb",
+    "words": [
+      {
+        "term": "Adore",
+        "definition": "A stronger way to say love",
+        "example": "I adore lentil stew",
+        "cloze": "adore"
+      },
+      {
+        "term": "Be even (with sb)",
+        "definition": "Not owing anything to someone",
+        "example": "Here are the 5 bucks I owed you, now we're even.",
+        "cloze": "even"
+      },
+      {
+        "term": "Bicker",
+        "definition": "To have a small, unimportant argument",
+        "example": "They were bickering about the color of the new curtains",
+        "cloze": "bickering"
+      },
+      {
+        "term": "Endearing",
+        "definition": "Inspiring affection",
+        "example": "His smile is endearing",
+        "cloze": "endearing"
+      },
+      {
+        "term": "Flaw",
+        "definition": "A defect or imperfection",
+        "example": "She has many flaws, but she's the kindest person I know",
+        "cloze": "flaws"
+      },
+      {
+        "term": "I've had it (with sth)",
+        "definition": "To be sick of something, completely fed up",
+        "example": "I've had it with studying boring grammar textbooks!",
+        "cloze": "had it"
+      },
+      {
+        "term": "The bottom line is...",
+        "definition": "In summary; the main point is",
+        "example": "The bottom line is, I can't handle my job anymore",
+        "cloze": "bottom line"
+      },
+      {
+        "term": "Big deal",
+        "definition": "A big problem or important matter (also used sarcastically)",
+        "example": "I can take you to the airport, it's not a big deal",
+        "cloze": "big deal"
+      },
+      {
+        "term": "Let it go",
+        "definition": "Forget about something negative",
+        "example": "Are you still upset about that? Let it go!",
+        "cloze": "let it go"
+      }
+    ]
+  },
+  {
+    "id": "S1E4",
+    "title": "The One with George Stephanopoulos",
+    "words": [
+      {
+        "term": "Freak",
+        "definition": "Someone who looks or behaves very strangely",
+        "example": "He's never had chocolate? What a freak!",
+        "cloze": "freak"
+      },
+      {
+        "term": "Have a good time",
+        "definition": "To enjoy oneself",
+        "example": "Did you have a good time at the party?",
+        "cloze": "good time"
+      },
+      {
+        "term": "Never mind",
+        "definition": "Forget about it, don't worry about it",
+        "example": "Can you grab me a spoon? Never mind, I'll get it.",
+        "cloze": "never mind"
+      },
+      {
+        "term": "Nuts",
+        "definition": "Crazy",
+        "example": "She's nuts about chocolate fondue",
+        "cloze": "nuts"
+      },
+      {
+        "term": "Predicament",
+        "definition": "A difficult or unpleasant situation",
+        "example": "He's in a predicament: he wants to start a business but has no money",
+        "cloze": "predicament"
+      },
+      {
+        "term": "Take (one's) mind off (sth)",
+        "definition": "To distract someone from something",
+        "example": "A funny movie will take your mind off the break up",
+        "cloze": "take your mind off"
+      }
+    ]
+  },
+  {
+    "id": "S1E5",
+    "title": "The One with the East German Laundry Detergent",
+    "words": [
+      {
+        "term": "Be beyond (sb)",
+        "definition": "To be outside of one's capacity to understand",
+        "example": "Why you hired him is beyond me",
+        "cloze": "beyond me"
+      },
+      {
+        "term": "Blow (one's) mind",
+        "definition": "To surprise immensely",
+        "example": "It blows my mind how hot it is today",
+        "cloze": "blows my mind"
+      },
+      {
+        "term": "Gang up on (sb)",
+        "definition": "To act in a group against somebody",
+        "example": "They all ganged up on him in the meeting",
+        "cloze": "ganged up on"
+      },
+      {
+        "term": "Go out with sb",
+        "definition": "To date somebody",
+        "example": "They've been going out for about a year",
+        "cloze": "going out"
+      },
+      {
+        "term": "Here's the thing",
+        "definition": "Used to prepare the listener for what you're about to say",
+        "example": "Here's the thing, I'm a vegetarian, so I better not go to the barbeque",
+        "cloze": "here's the thing"
+      },
+      {
+        "term": "Make it",
+        "definition": "To achieve something difficult",
+        "example": "They made it to the final game, but lost",
+        "cloze": "made it"
+      },
+      {
+        "term": "Snuggle",
+        "definition": "To cuddle in a comfortable position",
+        "example": "We just snuggled on the couch and watched a movie",
+        "cloze": "snuggled"
+      },
+      {
+        "term": "Break up with (sb)",
+        "definition": "To end a relationship with somebody",
+        "example": "We broke up after 3 years of dating",
+        "cloze": "broke up"
+      }
+    ]
+  },
+  {
+    "id": "S1E6",
+    "title": "The One with the Butt",
+    "words": [
+      {
+        "term": "Awful",
+        "definition": "Terrible, very bad",
+        "example": "I had an awful day and on top of that it's raining",
+        "cloze": "awful"
+      },
+      {
+        "term": "Change (one's) mind",
+        "definition": "To change one's opinion about something",
+        "example": "That documentary made me change my mind about vegetarianism",
+        "cloze": "change my mind"
+      },
+      {
+        "term": "Crappy",
+        "definition": "Of bad quality",
+        "example": "What a crappy movie",
+        "cloze": "crappy"
+      },
+      {
+        "term": "For the hell of it",
+        "definition": "For no particular reason, just for fun",
+        "example": "We're going to go to the beach just for the hell of it",
+        "cloze": "for the hell of it"
+      },
+      {
+        "term": "It's worth it",
+        "definition": "The effort or cost is justified by the benefit",
+        "example": "Going to Machu Picchu is expensive, but it's totally worth it!",
+        "cloze": "worth it"
+      },
+      {
+        "term": "Opening Line",
+        "definition": "First comment used to start a conversation with someone",
+        "example": "That is the worst opening line I've ever heard",
+        "cloze": "opening line"
+      },
+      {
+        "term": "Out of (sb's) league",
+        "definition": "Said of someone who is too attractive or successful for you to date",
+        "example": "It's not worth trying, she's out of my league",
+        "cloze": "out of my league"
+      },
+      {
+        "term": "Resent",
+        "definition": "To feel anger and displeasure toward someone",
+        "example": "Ross resents Pablo for stealing Rachel",
+        "cloze": "resents"
+      }
+    ]
+  },
+  {
+    "id": "S1E7",
+    "title": "The One with the Blackout",
+    "words": [
+      {
+        "term": "Break down",
+        "definition": "To stop working properly",
+        "example": "My car broke down last week",
+        "cloze": "broke down"
+      },
+      {
+        "term": "Eligible",
+        "definition": "Suitable as a romantic partner",
+        "example": "He's a very eligible bachelor",
+        "cloze": "eligible"
+      },
+      {
+        "term": "Friend Zone",
+        "definition": "The situation where you like someone romantically but they just see you as a friend",
+        "example": "You didn't make a move and now you're stuck in the friend zone",
+        "cloze": "friend zone"
+      },
+      {
+        "term": "Loathe",
+        "definition": "To deeply hate something or someone",
+        "example": "I loathe politics",
+        "cloze": "loathe"
+      },
+      {
+        "term": "Make a move",
+        "definition": "To take advantage of an opportunity, usually romantically",
+        "example": "You better make a move before someone else does",
+        "cloze": "make a move"
+      },
+      {
+        "term": "On top of the world",
+        "definition": "Extremely happy",
+        "example": "She was on top of the world after her promotion",
+        "cloze": "on top of the world"
+      },
+      {
+        "term": "Overrated",
+        "definition": "Considered to be better than it actually is",
+        "example": "That restaurant is totally overrated",
+        "cloze": "overrated"
+      },
+      {
+        "term": "Scared to death",
+        "definition": "Extremely scared",
+        "example": "I'm scared to death of heights",
+        "cloze": "scared to death"
+      }
+    ]
+  },
+  {
+    "id": "S1E8",
+    "title": "The One Where Nana Dies Twice",
+    "words": [
+      {
+        "term": "Hold Up",
+        "definition": "To make someone wait; to delay someone",
+        "example": "I got held up at the supermarket today",
+        "cloze": "held up"
+      },
+      {
+        "term": "Look into (sth)",
+        "definition": "To investigate something",
+        "example": "I'm going to look into spending Christmas in the Caribbean",
+        "cloze": "look into"
+      },
+      {
+        "term": "Pass out",
+        "definition": "To faint",
+        "example": "She passes out every time she sees blood",
+        "cloze": "passes out"
+      },
+      {
+        "term": "Pick on (sb)",
+        "definition": "To treat someone unfairly, to bully",
+        "example": "Don't pick on your little brother!",
+        "cloze": "pick on"
+      },
+      {
+        "term": "Show (sth) off",
+        "definition": "To brag or boast about something",
+        "example": "He keeps showing off his new car",
+        "cloze": "showing off"
+      },
+      {
+        "term": "Vibe",
+        "definition": "An intangible energy or feeling you can perceive from a person or place",
+        "example": "Her new boyfriend gives me a good vibe",
+        "cloze": "vibe"
+      },
+      {
+        "term": "Get along",
+        "definition": "To have a good relationship with someone",
+        "example": "I used to fight with my brother, but now we get along fine.",
+        "cloze": "get along"
+      }
+    ]
+  },
+  {
+    "id": "S1E9",
+    "title": "The One Where Underdog Gets Away",
+    "words": [
+      {
+        "term": "Be behind (sth)",
+        "definition": "To support something",
+        "example": "I'm completely behind your decision to move to Spain",
+        "cloze": "behind"
+      },
+      {
+        "term": "Bust (one's) ass",
+        "definition": "To work really hard on something",
+        "example": "I've been busting my ass making dinner for you",
+        "cloze": "busting my ass"
+      },
+      {
+        "term": "Infectious",
+        "definition": "Contagious, able to be spread (like laughter)",
+        "example": "She has the most infectious laugh I've ever heard",
+        "cloze": "infectious"
+      },
+      {
+        "term": "Mope",
+        "definition": "To whine, complain, and be depressed",
+        "example": "Stop moping and do something about it!",
+        "cloze": "moping"
+      },
+      {
+        "term": "Ruin",
+        "definition": "To destroy, to make something unusable",
+        "example": "He spilled some paint and ruined the picture",
+        "cloze": "ruined"
+      },
+      {
+        "term": "Smirk",
+        "definition": "A sly, knowing smile",
+        "example": "Why are you smirking at me?",
+        "cloze": "smirking"
+      }
+    ]
+  },
+  {
+    "id": "S1E10",
+    "title": "The One with the Monkey",
+    "words": [
+      {
+        "term": "Catch up (with sb)",
+        "definition": "To inform someone of the latest news in your life",
+        "example": "Let's catch up over coffee next week, are you free?",
+        "cloze": "catch up"
+      },
+      {
+        "term": "Drag one's feet",
+        "definition": "To do something slowly and lazily",
+        "example": "Stop dragging your feet and go make your dreams happen",
+        "cloze": "dragging your feet"
+      },
+      {
+        "term": "Have a blast",
+        "definition": "Have a really good time",
+        "example": "They had a blast at the festival",
+        "cloze": "blast"
+      },
+      {
+        "term": "Juggle",
+        "definition": "To try to do many things at the same time",
+        "example": "I've been juggling so many things at work",
+        "cloze": "juggling"
+      },
+      {
+        "term": "Mingle",
+        "definition": "To interact socially with other people",
+        "example": "I'd rather watch a movie than mingle with strangers at a party",
+        "cloze": "mingle"
+      },
+      {
+        "term": "Pact",
+        "definition": "An agreement between people",
+        "example": "We made a pact to study English every day",
+        "cloze": "pact"
+      },
+      {
+        "term": "Show up",
+        "definition": "To arrive somewhere",
+        "example": "You can't show up drunk at work",
+        "cloze": "show up"
+      },
+      {
+        "term": "Snap",
+        "definition": "To suddenly lose control in an eruption of emotion",
+        "example": "After years of working with a horrible boss, she finally snapped",
+        "cloze": "snapped"
+      },
+      {
+        "term": "You wish!",
+        "definition": "Used to say what someone said is not true or will never happen",
+        "example": "'Jennifer will go out with me.' 'You wish!'",
+        "cloze": "you wish"
+      },
+      {
+        "term": "Make out",
+        "definition": "To kiss passionately",
+        "example": "The teenagers made out on the couch",
+        "cloze": "made out"
+      }
+    ]
+  },
+  {
+    "id": "S1E11",
+    "title": "The One with Mrs. Bing",
+    "words": [
+      {
+        "term": "Beam with pride",
+        "definition": "To have an obvious look of pride on your face",
+        "example": "She was beaming with pride as she accepted the award",
+        "cloze": "beaming with pride"
+      },
+      {
+        "term": "Break sb's heart",
+        "definition": "To overwhelm someone with sadness",
+        "example": "She completely broke his heart when she asked for a divorce",
+        "cloze": "broke his heart"
+      },
+      {
+        "term": "Come out of (one's) shell",
+        "definition": "To start being more comfortable in social situations",
+        "example": "He will come out of his shell when he gets to know you better",
+        "cloze": "come out of his shell"
+      },
+      {
+        "term": "Crave",
+        "definition": "To have a specific strong desire for something",
+        "example": "I'm craving a cigarette, but I'm trying to quit",
+        "cloze": "craving"
+      },
+      {
+        "term": "Euphemism",
+        "definition": "A polite word used in place of something unpleasant or rude",
+        "example": "'Pass away' is a euphemism for 'die'",
+        "cloze": "euphemism"
+      },
+      {
+        "term": "Famished",
+        "definition": "Starving, very hungry",
+        "example": "I was famished after running the marathon",
+        "cloze": "famished"
+      },
+      {
+        "term": "Knockout",
+        "definition": "An extremely attractive person",
+        "example": "His sister is a knockout",
+        "cloze": "knockout"
+      },
+      {
+        "term": "Mean it",
+        "definition": "Used to show that what you're saying is very genuine",
+        "example": "I mean it, you're a really amazing cook",
+        "cloze": "mean it"
+      },
+      {
+        "term": "Give something a shot",
+        "definition": "To try something or attempt to do something",
+        "example": "I've never played basketball before, but I'll give it a shot",
+        "cloze": "give it a shot"
+      },
+      {
+        "term": "Stop by",
+        "definition": "To visit someone briefly",
+        "example": "Do you want to stop by the house and grab your things?",
+        "cloze": "stop by"
+      },
+      {
+        "term": "Good-looking",
+        "definition": "Attractive",
+        "example": "Angelina Jolie is really good looking",
+        "cloze": "good looking"
+      },
+      {
+        "term": "Woozy",
+        "definition": "Dizzy or slightly faint",
+        "example": "He felt woozy from eating so much at the party",
+        "cloze": "woozy"
+      }
+    ]
+  },
+  {
+    "id": "S1E12",
+    "title": "The One with the Dozen Lasagnas",
+    "words": [
+      {
+        "term": "Charming",
+        "definition": "Pleasant, attractive, smooth-talking",
+        "example": "He's a regular prince charming",
+        "cloze": "charming"
+      },
+      {
+        "term": "Distraught",
+        "definition": "Really upset or distressed",
+        "example": "She's going to be distraught when you break up with her",
+        "cloze": "distraught"
+      },
+      {
+        "term": "Fling",
+        "definition": "A short, intense romantic relationship",
+        "example": "They had a fling last summer but it didn't last long",
+        "cloze": "fling"
+      },
+      {
+        "term": "Heads up",
+        "definition": "A warning or advance notice about something",
+        "example": "Just a heads up, it might rain so take your umbrella",
+        "cloze": "heads up"
+      },
+      {
+        "term": "Nauseous",
+        "definition": "Feeling sick, wanting to vomit",
+        "example": "I feel nauseous every time I smell hot dogs",
+        "cloze": "nauseous"
+      },
+      {
+        "term": "Overwhelm",
+        "definition": "To have a feeling of too much to deal with",
+        "example": "I'm overwhelmed with my job and my studies",
+        "cloze": "overwhelmed"
+      },
+      {
+        "term": "Things get ugly",
+        "definition": "Said when a situation gets bad or chaotic",
+        "example": "When she caught him cheating things got ugly.",
+        "cloze": "things got ugly"
+      },
+      {
+        "term": "Wuss",
+        "definition": "An insult saying someone is weak or cowardly",
+        "example": "Don't be a wuss, rollercoasters aren't that scary",
+        "cloze": "wuss"
+      }
+    ]
+  },
+  {
+    "id": "S1E13",
+    "title": "The One with the Boobies",
+    "words": [
+      {
+        "term": "Back up (there)",
+        "definition": "Say that again, rewind what you just said",
+        "example": "Back up there, what did he tell you?",
+        "cloze": "back up"
+      },
+      {
+        "term": "Between a Rock and a Hard Place",
+        "definition": "In a very difficult situation with no easy way out",
+        "example": "I was between a rock and a hard place when she asked me to choose",
+        "cloze": "between a rock and a hard place"
+      },
+      {
+        "term": "Come clean",
+        "definition": "To confess something",
+        "example": "The politician finally came clean about stealing all that money",
+        "cloze": "came clean"
+      },
+      {
+        "term": "Go the distance",
+        "definition": "To make a long-term commitment",
+        "example": "He really went the distance, being married for over 50 years",
+        "cloze": "went the distance"
+      },
+      {
+        "term": "Keep an eye on (sth/sb)",
+        "definition": "To watch something or someone cautiously",
+        "example": "Could you keep an eye on this sauce and make sure it doesn't burn?",
+        "cloze": "keep an eye on"
+      },
+      {
+        "term": "Low self-esteem",
+        "definition": "A lack of confidence; not valuing yourself much",
+        "example": "She had low self-esteem in high school, but now she's very confident",
+        "cloze": "low self-esteem"
+      },
+      {
+        "term": "Sabotage",
+        "definition": "To deliberately destroy or damage something to prevent success",
+        "example": "He tried to sabotage her project so he could win the competition",
+        "cloze": "sabotage"
+      },
+      {
+        "term": "Stand-up guy",
+        "definition": "Someone with strong values and good character",
+        "example": "Everyone agrees he's a really stand-up guy",
+        "cloze": "stand-up guy"
+      },
+      {
+        "term": "Creepy",
+        "definition": "Causing an unpleasant feeling of fear or unease",
+        "example": "He's always staring at us, it's really creepy",
+        "cloze": "creepy"
+      },
+      {
+        "term": "For God's sake",
+        "definition": "Exclamation expressing surprise, anger, or impatience",
+        "example": "For God's sake, why would you put spicy sauce on pancakes?",
+        "cloze": "for god's sake"
+      }
+    ]
+  },
+  {
+    "id": "S1E14",
+    "title": "The One with the Candy Hearts",
+    "words": [
+      {
+        "term": "Barely",
+        "definition": "Hardly, almost not at all",
+        "example": "He could barely see what was happening",
+        "cloze": "barely"
+      },
+      {
+        "term": "Don't you dare",
+        "definition": "Used to threaten or warn someone not to do something",
+        "example": "Don't you dare drink the last beer",
+        "cloze": "don't you dare"
+      },
+      {
+        "term": "Get back in the game",
+        "definition": "To return to action, especially in dating",
+        "example": "You broke up 6 months ago, it's time to get back in the game",
+        "cloze": "get back in the game"
+      },
+      {
+        "term": "Jet lag",
+        "definition": "Fatigue caused by traveling across multiple time zones",
+        "example": "Jet lag is really bad when you fly to Australia",
+        "cloze": "jet lag"
+      },
+      {
+        "term": "Set (sb) up (with sb)",
+        "definition": "To arrange a date between two people",
+        "example": "I set up my two best friends, but it didn't work out",
+        "cloze": "set up"
+      },
+      {
+        "term": "Take (sb) out",
+        "definition": "To go out on a date with someone",
+        "example": "Could I take you out for dinner sometime?",
+        "cloze": "take you out"
+      },
+      {
+        "term": "Throw up",
+        "definition": "To vomit",
+        "example": "He got the flu and couldn't stop throwing up",
+        "cloze": "throwing up"
+      },
+      {
+        "term": "Way to go!",
+        "definition": "Good job, well done",
+        "example": "You scored three goals, way to go!",
+        "cloze": "way to go"
+      },
+      {
+        "term": "Bail on (sb)",
+        "definition": "To ditch someone, to cancel plans last minute",
+        "example": "I can't believe you bailed on me and I had to watch the movie alone",
+        "cloze": "bailed on"
+      },
+      {
+        "term": "Screw up",
+        "definition": "To fail at something or make a bad mistake",
+        "example": "We screwed up on the English exam and didn't pass",
+        "cloze": "screwed up"
+      },
+      {
+        "term": "Needy",
+        "definition": "Overly in need of love and attention",
+        "example": "He can't get a date because he's too needy and clingy",
+        "cloze": "needy"
+      }
+    ]
+  },
+  {
+    "id": "S1E15",
+    "title": "The One with the Stoned Guy",
+    "words": [
+      {
+        "term": "Brag",
+        "definition": "To talk in a boastful manner about yourself",
+        "example": "Stop bragging about winning",
+        "cloze": "bragging"
+      },
+      {
+        "term": "Catch a movie",
+        "definition": "To see a movie, especially at the theater",
+        "example": "You want to grab dinner then catch a movie?",
+        "cloze": "catch a movie"
+      },
+      {
+        "term": "Flattering",
+        "definition": "Nice-looking; making someone look their best",
+        "example": "That's a very flattering dress, where did you buy it?",
+        "cloze": "flattering"
+      },
+      {
+        "term": "Prank",
+        "definition": "A practical joke or mischievous act played on someone",
+        "example": "They pulled a prank on their teacher",
+        "cloze": "prank"
+      },
+      {
+        "term": "Root for (sth/sb)",
+        "definition": "To cheer for or support someone",
+        "example": "They were rooting for Spain to win the world cup",
+        "cloze": "rooting for"
+      },
+      {
+        "term": "Seal the deal",
+        "definition": "To make something official or final",
+        "example": "We went back to my place and then I sealed the deal",
+        "cloze": "sealed the deal"
+      },
+      {
+        "term": "Admit (sth)",
+        "definition": "To confess that something is true",
+        "example": "He admitted he stole her chocolate",
+        "cloze": "admitted"
+      },
+      {
+        "term": "Figure out (sth)",
+        "definition": "To work out a solution to something",
+        "example": "He figured out that the best way to get there was by train",
+        "cloze": "figured out"
+      }
+    ]
+  },
+  {
+    "id": "S2E1",
+    "title": "The One with Ross's New Girlfriend",
+    "words": [
+      {
+        "term": "Silver lining",
+        "definition": "The hope or bright side to a negative situation",
+        "example": "I can't see any silver lining to this situation",
+        "cloze": "silver lining"
+      },
+      {
+        "term": "Take advantage of (sb)",
+        "definition": "To exploit someone's weakness for your own benefit",
+        "example": "Be careful when drinking because you can be taken advantage of",
+        "cloze": "taken advantage of"
+      }
+    ]
+  },
+  {
+    "id": "S2E2",
+    "title": "The One with the Breast Milk",
+    "words": [
+      {
+        "term": "Cheat on (sb)",
+        "definition": "To be sexually unfaithful to a partner",
+        "example": "His wife was cheating on him",
+        "cloze": "cheating on"
+      },
+      {
+        "term": "Grab (food/drinks)",
+        "definition": "To eat out or get a drink casually",
+        "example": "Want to grab a drink after work?",
+        "cloze": "grab a drink"
+      },
+      {
+        "term": "No wonder",
+        "definition": "Used to say that something isn't surprising",
+        "example": "No wonder the blender isn't working, it's not plugged in!",
+        "cloze": "no wonder"
+      },
+      {
+        "term": "Paranoid",
+        "definition": "Feeling extremely and irrationally nervous or fearful",
+        "example": "He's paranoid about scoring well on his English exam",
+        "cloze": "paranoid"
+      },
+      {
+        "term": "Quality time",
+        "definition": "Time spent meaningfully bonding with someone you care about",
+        "example": "We're going fishing to spend some quality time together.",
+        "cloze": "quality time"
+      },
+      {
+        "term": "Stab (sb) in the back",
+        "definition": "To betray someone",
+        "example": "Her planning a trip without him felt like a stab in the back",
+        "cloze": "stab in the back"
+      },
+      {
+        "term": "Stand (one's) ground",
+        "definition": "To maintain your position despite other people's pressure",
+        "example": "You have to stand your ground and fight for what you believe",
+        "cloze": "stand your ground"
+      }
+    ]
+  },
+  {
+    "id": "S2E10",
+    "title": "The One with Russ",
+    "words": [
+      {
+        "term": "Ecstatic",
+        "definition": "Very excited and filled with joy",
+        "example": "He seems ecstatic about his new job",
+        "cloze": "ecstatic"
+      },
+      {
+        "term": "Fall off the wagon",
+        "definition": "To return to a bad habit after quitting",
+        "example": "Unfortunately, she fell off the wagon shortly after the divorce",
+        "cloze": "fell off the wagon"
+      },
+      {
+        "term": "Get used (to sth)",
+        "definition": "To become accustomed to something",
+        "example": "I'm finally getting used to living in the city",
+        "cloze": "getting used to"
+      },
+      {
+        "term": "Psyched (about sth)",
+        "definition": "Very excited about something",
+        "example": "I'm psyched to go see the new Star Wars movie",
+        "cloze": "psyched"
+      },
+      {
+        "term": "Sober",
+        "definition": "Not drunk or under the influence",
+        "example": "He's been clean and sober for five years now",
+        "cloze": "sober"
+      },
+      {
+        "term": "Wasted",
+        "definition": "Very drunk",
+        "example": "I got wasted at their wedding",
+        "cloze": "wasted"
+      }
+    ]
+  },
+  {
+    "id": "S2E11",
+    "title": "The One with the Lesbian Wedding",
+    "words": [
+      {
+        "term": "Call off",
+        "definition": "To decide something won't happen; to cancel",
+        "example": "They decided to call off the wedding after she caught him cheating.",
+        "cloze": "call off"
+      },
+      {
+        "term": "Drop a bomb (on sb)",
+        "definition": "To give a shocking or unexpected piece of news",
+        "example": "She dropped a bomb by announcing she's moving abroad.",
+        "cloze": "dropped a bomb"
+      },
+      {
+        "term": "Feel for (sb)",
+        "definition": "To empathize with someone",
+        "example": "I feel for her, her mother just passed away.",
+        "cloze": "feel for"
+      },
+      {
+        "term": "Futile",
+        "definition": "Pointless, having no useful result",
+        "example": "It's futile to try to convince her, she's made up her mind.",
+        "cloze": "futile"
+      },
+      {
+        "term": "Reluctant",
+        "definition": "Hesitant or unwilling to do something",
+        "example": "I'm reluctant to ask her out on a second date.",
+        "cloze": "reluctant"
+      },
+      {
+        "term": "Talk (sb) out of (sth)",
+        "definition": "To convince someone not to do something",
+        "example": "I'm ready for a new adventure, so don't try to talk me out of moving",
+        "cloze": "talk me out of"
+      },
+      {
+        "term": "Unfinished business",
+        "definition": "Matters that still need to be dealt with",
+        "example": "We have some unfinished business before we leave on vacation",
+        "cloze": "unfinished business"
+      },
+      {
+        "term": "Worth a shot",
+        "definition": "Worth trying, even if success isn't guaranteed",
+        "example": "It's worth a shot talking to her. Maybe she'll go out with you.",
+        "cloze": "worth a shot"
+      }
+    ]
+  },
+  {
+    "id": "S2E12",
+    "title": "The One After the Superbowl, Part 1",
+    "words": [
+      {
+        "term": "Get (sb) off your back",
+        "definition": "To get someone to stop criticizing or annoying you",
+        "example": "My boss won't get off my back about this new project",
+        "cloze": "off my back"
+      },
+      {
+        "term": "Pursue",
+        "definition": "To seek to attain or accomplish something",
+        "example": "Sophie was being pursued by a number of men",
+        "cloze": "pursued"
+      },
+      {
+        "term": "Stalk",
+        "definition": "To follow, watch, or harass someone obsessively",
+        "example": "It's become really common to stalk people on Facebook",
+        "cloze": "stalk"
+      },
+      {
+        "term": "Track (sb/sth) down",
+        "definition": "To find someone or something after searching",
+        "example": "I tracked down my long-lost brother, and he lives just 5 miles away",
+        "cloze": "tracked down"
+      },
+      {
+        "term": "Word on the street",
+        "definition": "A rumor going around",
+        "example": "Word on the street is she has a new boyfriend",
+        "cloze": "word on the street"
+      }
+    ]
+  },
+  {
+    "id": "S2E13",
+    "title": "The One After the Superbowl, Part 2",
+    "words": [
+      {
+        "term": "Be chicken",
+        "definition": "To be scared or cowardly",
+        "example": "Are you really too chicken to tell her you think she's cute?",
+        "cloze": "chicken"
+      },
+      {
+        "term": "Smoking",
+        "definition": "Really sexy or attractive (slang)",
+        "example": "My chemistry teacher is smoking",
+        "cloze": "smoking"
+      }
+    ]
+  },
+  {
+    "id": "S2E14",
+    "title": "The One with the Prom Video",
+    "words": [
+      {
+        "term": "Buck",
+        "definition": "A dollar (informal)",
+        "example": "Can I borrow a few bucks?",
+        "cloze": "bucks"
+      },
+      {
+        "term": "Check (sb) out",
+        "definition": "To look at someone with romantic interest",
+        "example": "Hey, did you notice that girl over there is checking you out?",
+        "cloze": "checking you out"
+      },
+      {
+        "term": "Fall for sb",
+        "definition": "To fall in love with someone",
+        "example": "I think she's falling for her professor",
+        "cloze": "falling for"
+      },
+      {
+        "term": "Flashy",
+        "definition": "Bright, showy, sometimes expensively so",
+        "example": "I'm not sure I like that hat, it's too flashy",
+        "cloze": "flashy"
+      },
+      {
+        "term": "Get back on track",
+        "definition": "To return to the right path or schedule",
+        "example": "We need to fix this machine so we can get production back on track",
+        "cloze": "back on track"
+      },
+      {
+        "term": "Hang in there",
+        "definition": "Used to tell someone to remain determined in a hard situation",
+        "example": "Hang in there, I'm sure you'll find a new job",
+        "cloze": "hang in there"
+      },
+      {
+        "term": "Knight in shining armour",
+        "definition": "A man who heroically rescues or helps someone",
+        "example": "He was her knight in shining armour when he showed up with flowers",
+        "cloze": "knight in shining armour"
+      },
+      {
+        "term": "My bad",
+        "definition": "Used to apologize for a mistake",
+        "example": "I burned the fish, my bad.",
+        "cloze": "my bad"
+      },
+      {
+        "term": "Sharp",
+        "definition": "Attractive, stylish and well-dressed",
+        "example": "You look sharp in that shirt",
+        "cloze": "sharp"
+      },
+      {
+        "term": "Take a chill pill",
+        "definition": "Relax, calm down",
+        "example": "I'm almost finished with this project, take a chill pill",
+        "cloze": "chill pill"
+      }
+    ]
+  },
+  {
+    "id": "S2E15",
+    "title": "The One Where Ross and Rachel… You Know",
+    "words": [
+      {
+        "term": "Be into sb",
+        "definition": "To be romantically attracted to someone",
+        "example": "You should ask her out, it's obvious she's into you",
+        "cloze": "into you"
+      },
+      {
+        "term": "Be smitten",
+        "definition": "To be strongly attracted to someone",
+        "example": "I think she's smitten with her teacher",
+        "cloze": "smitten"
+      },
+      {
+        "term": "Cross the line",
+        "definition": "To go beyond acceptable limits",
+        "example": "He crossed the line by flirting with his boss during the meeting",
+        "cloze": "crossed the line"
+      },
+      {
+        "term": "Make it up (to sb)",
+        "definition": "To compensate for a mistake or bad action",
+        "example": "She missed his game, so she made it up by buying him ice cream",
+        "cloze": "made it up"
+      },
+      {
+        "term": "Split up",
+        "definition": "To break up or separate from a partner",
+        "example": "They would split up if it weren't for their kids",
+        "cloze": "split up"
+      },
+      {
+        "term": "There's no rush",
+        "definition": "There's no need to hurry",
+        "example": "There's no rush, you can take your time with that report",
+        "cloze": "no rush"
+      },
+      {
+        "term": "Trigger",
+        "definition": "To cause or activate something",
+        "example": "The smell of her perfume triggered a memory from his childhood",
+        "cloze": "triggered"
+      }
+    ]
+  },
+  {
+    "id": "S2E16",
+    "title": "The One Where Joey Moves Out",
+    "words": [
+      {
+        "term": "Be an item",
+        "definition": "To be a romantic couple",
+        "example": "I heard she and that singer are an item",
+        "cloze": "an item"
+      },
+      {
+        "term": "Be cool (with sth)",
+        "definition": "To agree to or be at peace with something",
+        "example": "Are you cool if I go out with the guys tonight?",
+        "cloze": "cool"
+      },
+      {
+        "term": "Cover (sth) up",
+        "definition": "To hide something through deception",
+        "example": "You're a terrible liar, I can tell you're covering something up",
+        "cloze": "covering something up"
+      },
+      {
+        "term": "Crazy about (sb/sth)",
+        "definition": "To like someone or something a lot",
+        "example": "I'm crazy about their pumpkin pie ice cream!",
+        "cloze": "crazy about"
+      },
+      {
+        "term": "Have a chip on one's shoulder",
+        "definition": "To have a grudge that makes you easily argumentative",
+        "example": "He's had a chip on his shoulder since he wasn't invited to the party",
+        "cloze": "chip on his shoulder"
+      },
+      {
+        "term": "Let's face it",
+        "definition": "Used before saying something unpleasant but true",
+        "example": "Let's face it, the Polar Bears are going to go extinct if something doesn't change",
+        "cloze": "let's face it"
+      },
+      {
+        "term": "Live vicariously (through sb)",
+        "definition": "To enjoy experiences through someone else as if they were your own",
+        "example": "It's very common that parents live vicariously through their children",
+        "cloze": "vicariously"
+      },
+      {
+        "term": "Load of crap",
+        "definition": "A complete lie or nonsense",
+        "example": "He told you he found it? What a load of crap, he must have stolen it.",
+        "cloze": "load of crap"
+      }
+    ]
+  },
+  {
+    "id": "S2E18",
+    "title": "The One Where Dr. Ramoray Dies",
+    "words": [
+      {
+        "term": "Be there for (sb)",
+        "definition": "To make yourself available to support someone",
+        "example": "If you need someone to talk to, I'm here for you.",
+        "cloze": "here for you"
+      },
+      {
+        "term": "Break out the champagne",
+        "definition": "To celebrate something",
+        "example": "You passed your exam? Let's break out the champagne!",
+        "cloze": "break out the champagne"
+      },
+      {
+        "term": "Get to know (sb)",
+        "definition": "To become more familiar with someone",
+        "example": "I still haven't gotten to know my brother's new girlfriend",
+        "cloze": "gotten to know"
+      },
+      {
+        "term": "Have the last word",
+        "definition": "To say the final statement in an argument, feeling victorious",
+        "example": "My parents' fights never end because they both want to have the last word",
+        "cloze": "last word"
+      },
+      {
+        "term": "Thoughtful",
+        "definition": "Kind and considerate towards others",
+        "example": "You wrote a very thoughtful message on my card, thanks!",
+        "cloze": "thoughtful"
+      }
+    ]
+  },
+  {
+    "id": "S2E19",
+    "title": "The One Where Eddie Won't Go",
+    "words": [
+      {
+        "term": "Be hung up (on sth)",
+        "definition": "To be thinking about something or someone too much",
+        "example": "He's hung up on the results of his exam",
+        "cloze": "hung up on"
+      },
+      {
+        "term": "Come off as",
+        "definition": "To give a certain impression to people",
+        "example": "That guy came off as a jerk when I first met him",
+        "cloze": "came off as"
+      },
+      {
+        "term": "Condescending",
+        "definition": "Acting as if you're better or smarter than others",
+        "example": "I hate when rich people act condescending",
+        "cloze": "condescending"
+      },
+      {
+        "term": "Live the dream",
+        "definition": "To live a very satisfying, ideal life",
+        "example": "He moved to Costa Rica and is living the dream",
+        "cloze": "living the dream"
+      },
+      {
+        "term": "Out of the blue",
+        "definition": "Sudden and completely unexpected",
+        "example": "The politician's comment seemed really out of the blue",
+        "cloze": "out of the blue"
+      },
+      {
+        "term": "Road trip",
+        "definition": "A journey made by road, usually for fun",
+        "example": "We took a road trip on Route 66",
+        "cloze": "road trip"
+      },
+      {
+        "term": "Suck it up",
+        "definition": "Accept a difficult situation without complaining",
+        "example": "I know we lost, but we have to suck it up and win the next game",
+        "cloze": "suck it up"
+      }
+    ]
+  },
+  {
+    "id": "S2E20",
+    "title": "The One Where Old Yeller Dies",
+    "words": [
+      {
+        "term": "Ditch sb",
+        "definition": "To abandon someone unexpectedly",
+        "example": "She was annoying us, so we ditched her at the bar",
+        "cloze": "ditched her"
+      },
+      {
+        "term": "Hog",
+        "definition": "To take up too much of something selfishly",
+        "example": "They don't sleep together anymore because he always hogs the bed",
+        "cloze": "hogs"
+      },
+      {
+        "term": "Kick in",
+        "definition": "To take effect",
+        "example": "It takes about 30 minutes for the medicine to kick in",
+        "cloze": "kick in"
+      },
+      {
+        "term": "Leftovers",
+        "definition": "Food that remains uneaten after a meal",
+        "example": "Thanksgiving was so big we have leftovers for the next couple days.",
+        "cloze": "leftovers"
+      }
+    ]
+  },
+  {
+    "id": "S2E21",
+    "title": "The One with the Bullies",
+    "words": [
+      {
+        "term": "Be on the same page",
+        "definition": "To be thinking in the same way about something",
+        "example": "It's important to get on the same page before beginning negotiations.",
+        "cloze": "on the same page"
+      },
+      {
+        "term": "Chicken out",
+        "definition": "To not follow through with something because of fear",
+        "example": "He was going to ask her on a date, but chickened out at the last minute",
+        "cloze": "chickened out"
+      },
+      {
+        "term": "Come to terms (with sth)",
+        "definition": "To slowly accept something difficult",
+        "example": "I'm starting to come to terms with our break up",
+        "cloze": "come to terms with"
+      },
+      {
+        "term": "Kudos (on sth)",
+        "definition": "Congratulations or praise",
+        "example": "Kudos for getting 100% on your test!",
+        "cloze": "kudos"
+      },
+      {
+        "term": "Stand up (to sb)",
+        "definition": "To defend yourself against someone treating you unfairly",
+        "example": "My mom taught me to always stand up to bullies",
+        "cloze": "stand up to"
+      },
+      {
+        "term": "Once in a blue moon",
+        "definition": "Very rarely",
+        "example": "I'll have a glass of wine once in a blue moon",
+        "cloze": "once in a blue moon"
+      }
+    ]
+  },
+  {
+    "id": "S2E22",
+    "title": "The One with the Two Parties",
+    "words": [
+      {
+        "term": "Denial",
+        "definition": "Refusing to admit to yourself that something is wrong",
+        "example": "I think you're in denial about your feelings for her",
+        "cloze": "denial"
+      },
+      {
+        "term": "Drop it",
+        "definition": "Stop talking about a particular topic",
+        "example": "We're not going to Disney World this year, so you can drop it.",
+        "cloze": "drop it"
+      },
+      {
+        "term": "Face it",
+        "definition": "Accept the truth, even if unpleasant",
+        "example": "Face it, I'll never get accepted to that university",
+        "cloze": "face it"
+      },
+      {
+        "term": "Hit the road",
+        "definition": "To leave a place",
+        "example": "It's getting late, we better hit the road",
+        "cloze": "hit the road"
+      },
+      {
+        "term": "Look on the bright side",
+        "definition": "To focus on the positive aspects of something",
+        "example": "You lost your phone, but look on the bright side: at least it wasn't your passport",
+        "cloze": "look on the bright side"
+      }
+    ]
+  },
+  {
+    "id": "S2E23",
+    "title": "The One with the Chicken Pox",
+    "words": [
+      {
+        "term": "Brown nose",
+        "definition": "To be overly friendly to someone in power to gain something",
+        "example": "The boss can totally tell that you're brown nosing",
+        "cloze": "brown nosing"
+      },
+      {
+        "term": "Drop the ball",
+        "definition": "To make a silly mistake or miss an opportunity",
+        "example": "He dropped the ball when he forgot to send the package",
+        "cloze": "dropped the ball"
+      },
+      {
+        "term": "Overhear",
+        "definition": "To involuntarily hear someone else's conversation",
+        "example": "I overheard that you are going to Paris in the spring",
+        "cloze": "overheard"
+      },
+      {
+        "term": "Ruffle (sb's) feathers",
+        "definition": "To cause annoyance, confusion, or agitation",
+        "example": "He's ruffling his brother's feathers by rooting against his favorite team",
+        "cloze": "ruffling his brother's feathers"
+      },
+      {
+        "term": "Uncalled for",
+        "definition": "Not necessary; rude or inappropriate given the situation",
+        "example": "His insults during the debate were completely uncalled for",
+        "cloze": "uncalled for"
+      }
+    ]
+  },
+  {
+    "id": "S2E24",
+    "title": "The One with Barry and Mindy's Wedding",
+    "words": [
+      {
+        "term": "Feel guilty",
+        "definition": "To feel that you are to blame for something",
+        "example": "I feel guilty that she got hurt after I lied",
+        "cloze": "feel guilty"
+      },
+      {
+        "term": "Get real",
+        "definition": "To start behaving in an authentic, realistic way",
+        "example": "You think you can win the lottery every week, get real!",
+        "cloze": "get real"
+      },
+      {
+        "term": "Make a toast",
+        "definition": "To raise your glass and say nice words for a special event",
+        "example": "He made a wonderful toast to his brother at the wedding",
+        "cloze": "toast"
+      },
+      {
+        "term": "Make sense",
+        "definition": "To be reasonable or logical",
+        "example": "It makes sense that you got sick, you haven't slept",
+        "cloze": "makes sense"
+      },
+      {
+        "term": "Over my dead body",
+        "definition": "A strong way to say you absolutely refuse to allow something",
+        "example": "Over my dead body you'll have the last piece of cake!",
+        "cloze": "over my dead body"
+      },
+      {
+        "term": "Stick with (sth)",
+        "definition": "To continue with something despite difficulties",
+        "example": "Are you going to stick with that job?",
+        "cloze": "stick with"
+      },
+      {
+        "term": "Move on",
+        "definition": "To stop dwelling on the past and continue with your life",
+        "example": "You need to forget about her and move on",
+        "cloze": "move on"
+      }
+    ]
+  }
+]
