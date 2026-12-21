@@ -1,0 +1,89 @@
+.top {
+  display: grid;
+  grid-template-columns: 1fr 21rem;
+  gap: 3rem;
+  align-items: center;
+}
+
+.today {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 32rem;
+}
+
+.today h1 {
+  font-size: clamp(2.25rem, 1.4rem + 3.6vw, 3.75rem);
+}
+
+.today p {
+  font-size: 1.1875rem;
+}
+
+.daily {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.daily h2 {
+  font-size: 1.125rem;
+}
+
+.season {
+  margin-top: 4rem;
+}
+
+.season h2 {
+  margin-bottom: 0.75rem;
+}
+
+.episodes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr));
+  column-gap: 3rem;
+  border-top: 1px solid var(--line);
+}
+
+.episode {
+  display: grid;
+  grid-template-columns: 2.75rem 1fr;
+  gap: 0 0.5rem;
+  height: 100%;
+  padding-block: 0.9rem 1rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.number {
+  grid-row: 1 / span 3;
+  color: var(--link);
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.title {
+  font-weight: 700;
+}
+
+.episode:hover .title {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.count {
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+.meter {
+  align-self: end;
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 56rem) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
