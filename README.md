@@ -17,7 +17,7 @@ If not, download Node.js from: https://nodejs.org
 ---
 
 ### Step 2 — Install dependencies
-Open a terminal **inside this folder** (friends-vocab-app) and run:
+Open a terminal in the project folder and run:
 ```
 npm install
 ```
@@ -35,7 +35,7 @@ Your browser will automatically open at **http://localhost:3000** 🎉
 
 ## 📁 Project structure
 ```
-friends-vocab-app/
+Vocabify/
   public/
     index.html        ← the HTML shell
   src/
