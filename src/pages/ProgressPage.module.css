@@ -1,0 +1,58 @@
+.page {
+  display: grid;
+  gap: 3rem;
+}
+
+.page section {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.note {
+  color: var(--ink-soft);
+}
+
+.page h1 + .note {
+  margin-top: 0.5rem;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 3rem;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  height: 11.5rem;
+}
+
+.forecast li {
+  display: grid;
+  justify-items: center;
+  line-height: 1.4;
+}
+
+.column {
+  width: 24px;
+  border-radius: 4px 4px 0 0;
+  background: var(--status-reviewing);
+}
+
+.day {
+  width: 100%;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  text-align: center;
+}
